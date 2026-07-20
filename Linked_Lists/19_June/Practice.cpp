@@ -94,22 +94,38 @@
 
 
 
-bool detectLoop(Node* head){
-    Node* temp = head;
+// bool detectLoop(Node* head){
+//     Node* temp = head;
 
-    Node* slow = head;
-    Node* fast = head;
+//     Node* slow = head;
+//     Node* fast = head;
 
-    while(temp!=null){
+//     while(temp!=null){
 
-        slow = slow->next;
-        fast = fast->next->next;
+//         slow = slow->next;
+//         fast = fast->next->next;
 
 
-        if(slow==fast){
-            return true;
-        }
-        return false;
+//         if(slow==fast){
+//             return true;
+//         }
+//         return false;
 
-    }
+//     }
+// }
+
+
+class car{
+    public :
+        int price;
+        string brand;
+};
+
+int main(){
+    car c1;
+    c1.brand("Lambo")
+    c1.price(500000)
+
+    return 0;
+
 }
